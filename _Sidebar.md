@@ -6,7 +6,7 @@
 # Basic app integration
 [Integrate Mist SDK](Integrate-mist-sdk)
 
-[Initialize App](Initialize-app)
+[Instantiate App](Instantiate-app)
 
 # Indoor location 
 
