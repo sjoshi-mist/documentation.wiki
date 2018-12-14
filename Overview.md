@@ -1,3 +1,3 @@
-This guide will provide detailed information on our SDK.
+This guide will provide detailed information on our Android SDK.
 
 
