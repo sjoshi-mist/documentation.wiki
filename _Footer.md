@@ -1,1 +1,1 @@
-For further questions please reach out to 
+For further questions please reach out to support@mist.com
