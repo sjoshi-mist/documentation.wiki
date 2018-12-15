@@ -1,5 +1,5 @@
 # Getting Started
-[Quick Start Guide](Quick-start-guide)
+[Quick Start Guide](Home)
 
 # Advanced Features
 [Indoor Location](indoor-location)
