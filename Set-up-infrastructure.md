@@ -1,0 +1,1 @@
+Before we get started with SDK integration, please make sure vBLE deployment guidelines are followed for location to work. Please find detailed deployment guide [here](https://support-portal.mist.com/hc/en-us/articles/115003498554-Mist-vBLE-deployment-guide)
