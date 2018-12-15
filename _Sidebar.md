@@ -2,6 +2,7 @@
 [Overview](Overview)
 
 [Getting Started](Getting-started)
+[Set Up Infrastruture](Set-up-infrastructure)
 
 # Basic app integration
 [Integrate Mist SDK](Integrate-mist-sdk)
