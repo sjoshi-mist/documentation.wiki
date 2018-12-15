@@ -1,19 +1,11 @@
-# Overview
-[Overview](Overview)
+#[Quick Start Guide](Quick-start-guide)
 
-[Getting Started](Getting-started)
-
-[Set Up Infrastruture](Set-up-infrastructure)
-
-# Basic app integration
-[Integrate Mist SDK](Integrate-mist-sdk)
-
-[Instantiate SDK](Instantiate-sdk)
-
-# SDK Usage
-[Location Callbacks](Location-callbacks)
+# Advanced Features
+[Indoor Location](indoor-location)
 
 [Zone/vBLE Notifications](Zone/vBLE-notifications)
+
+[Indoor Wayfinding](Indoor-wayfinding)
 
 # Other
 [Analysis and diagnostics](Analysis-and-diagnostics)
